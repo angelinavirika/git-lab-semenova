@@ -16,4 +16,4 @@
 
 ## GitHub Pages
 
-_(ссылка будет добавлена после публикации)_
+Сайт-визитка опубликован: https://angelinavirika.github.io/git-lab-semenova/
